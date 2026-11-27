@@ -1,0 +1,329 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Nonuniqueness in Vega Coso's question on accidental neutrality},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Spectral duality; insensitive distributions; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\ones}{\mathbf{1}}
+\newcommand{\simplex}{\overline{\Delta}}
+
+\title{Nonuniqueness in Vega Coso's question on accidental neutrality}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{26 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Vega Coso's open question in Section~9, p.~18 of arXiv:2610.16454v1
+in the negative: generic uniqueness of an insensitive distribution does not
+extend to $N\leq m$.
+For $N<m$, every admissible perturbation has other interior insensitive
+distributions arbitrarily close to the prescribed one. Depending on its
+rank, these lie either in a fixed-level affine slice or on a curve with
+varying level. At equality, for positive invertible amplitude matrices and
+linearly independent nonnegative spectral functions with at least one
+positive value at each parameter, each count from $1$ to $m$ occurs on a
+nonempty open set of admissible perturbations with simple real spectrum.
+The count comes from the nonnegative eigenlines of the matrix pencil.
+\end{abstract}
+
+\section{The question and the matrix equation}
+
+Vega Coso's Proposition~4.16 proves generic global uniqueness when the
+number $N$ of spectral modes exceeds the number $m$ of sites
+\cite[pp.~11--12]{vega}. Section~9 leaves $N\leq m$ open. We show that
+the strict range has the opposite behavior: the prescribed interior
+distribution is never isolated among all insensitive distributions.
+At equality, an eigenline argument shows why both uniqueness and
+nonuniqueness can persist under perturbation; an explicit two-site family
+gives the simplest obstruction. This concerns the setting without a prescribed duality
+relation, as in Propositions~4.15--4.16, not the complete spectral duality
+structures of the source's Theorem~5.1.
+
+Use the conventions of \cite[Section~2.2, equations~(1)--(2), and
+Section~4.6]{vega}. Let $A$ be a strictly positive $N\times m$ real matrix,
+let $\pi\in\RR^m$ have positive entries and $\ones^T\pi=1$, and fix
+$\beta>0$. Put
+\[
+ \mathcal D=\{D\in\RR^{N\times m}:D\pi=0\},\qquad B=\beta A+D.
+\]
+For functions $f_1,\ldots,f_N:(0,1)\to\RR$, write
+\[
+ u_z(\gamma)=\sum_{\nu=1}^N f_\nu(\gamma)A_{\nu z},\quad
+ s_z(\gamma)=\sum_{\nu=1}^N f_\nu(\gamma)
+                     \bigl((1+\beta)A_{\nu z}+D_{\nu z}\bigr).
+\]
+We call $D$ admissible when $s_z(\gamma)>0$ for every $z,\gamma$;
+this is hypothesis (H2). A probability vector $q\in\simplex
+=\{q\geq0:\ones^Tq=1\}$ is insensitive at level $c$ if
+\[
+ C(q,\gamma):=\frac{\sum_zq_zu_z(\gamma)}{\sum_zq_zs_z(\gamma)}=c
+ \quad\hbox{for all }\gamma\in(0,1).
+\]
+Under (H1), the linear independence of the $f_\nu$, this is equivalent to
+\begin{equation}\label{eq:pencil}
+ \bigl([1-c(1+\beta)]A-cD\bigr)q=0.
+\end{equation}
+Indeed, the denominator is positive and the coefficient of each
+$f_\nu$ in its difference from the numerator must vanish. Conversely,
+the matrix equation gives the functional identity even without (H1).
+In particular $D\pi=0$ gives the level $c_0=1/(1+\beta)$.
+
+\section{All strict dimension inequalities}
+
+\begin{lemma}\label{lem:slice}
+Assume (H1) and admissibility. The distributions insensitive at level
+$c_0$ are exactly $\ker D\cap\simplex$. Their affine dimension is
+$m-\operatorname{rank}D-1$, and $\pi$ is the unique such distribution
+if and only if $\operatorname{rank}D=m-1$.
+\end{lemma}
+\begin{proof}
+At $c=c_0$, equation~\eqref{eq:pencil} is $Dq=0$. Let
+$H=\{x:\ones^Tx=0\}$. Since $\pi\in\ker D$ and $\ones^T\pi=1$,
+\[
+ \ker D=\RR\pi\oplus(\ker D\cap H).
+\]
+Thus the normalized kernel is $\pi+(\ker D\cap H)$ and its dimension
+is $\dim\ker D-1=m-\operatorname{rank}D-1$. Because every coordinate
+of $\pi$ is strictly positive, a neighborhood of $\pi$ in that affine
+space lies in the simplex. Intersecting with the simplex therefore
+preserves its affine dimension. A positive dimension supplies distinct
+points arbitrarily close to $\pi$, while dimension zero gives just $\pi$.
+\end{proof}
+
+\begin{theorem}\label{thm:strict}
+Let $2\leq N<m$, with $A,\pi,\beta$ as above. For every admissible
+$D\in\mathcal D$, there are interior insensitive distributions
+$q\ne\pi$ arbitrarily close to $\pi$. More precisely:
+\begin{enumerate}
+\item If $\operatorname{rank}D\leq m-2$, a nonconstant line segment
+through $\pi$ consists of interior distributions at level $c_0$.
+\item If $\operatorname{rank}D=m-1$, necessarily $N=m-1$, and there is
+a continuous curve of interior distributions $q(\lambda)$ for all
+sufficiently small real $\lambda$, with
+\[
+ q(0)=\pi,\qquad Dq(\lambda)=\lambda Aq(\lambda),\qquad
+ C(q(\lambda),\gamma)=\frac1{1+\beta+\lambda}.
+\]
+For $\lambda\ne0$, $q(\lambda)\ne\pi$. This conclusion does not require (H1).
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+In the first case, $\ker D\cap H$ contains a nonzero vector $h$ by
+the dimension calculation in Lemma~\ref{lem:slice}, which itself uses
+no condition on the functions. For sufficiently small $|t|$, the vector
+$q=\pi+th$ is strictly positive, normalized and in $\ker D$. Equation~
+\eqref{eq:pencil} then gives its level $c_0$.
+
+In the second case $m-1\leq N<m$, so $N=m-1$ and $D$ has full row
+rank. Friedland \cite[proof of Theorem~4.1(2)--(3), p.~8]{friedland}
+uses invertible-block continuation and kernel variations in an
+optimization setting. Here we enforce normalization directly by choosing
+a right inverse with image in $H$. Start from, for instance,
+$T=D^T(DD^T)^{-1}$ \cite[p.~1, ``Right inverse'']{strang}.
+For completeness, $DD^T$ is invertible because
+$y^TDD^Ty=\|D^Ty\|^2$ vanishes only when $y=0$; hence $DT=I_N$.
+Define an $m\times N$ matrix
+\[
+ R=T-\pi\ones^TT.
+\]
+It satisfies $DR=I_N$ and $\ones^TR=0$. Since $I_m-\lambda RA$
+is invertible at $\lambda=0$, its determinant remains nonzero on
+some interval about zero. The adjugate formula makes its inverse
+continuous there. Set
+\begin{equation}\label{eq:curve}
+ q(\lambda)=(I_m-\lambda RA)^{-1}\pi.
+\end{equation}
+The identity $q=\pi+\lambda RAq$ gives $\ones^Tq=1$ and
+$Dq=\lambda Aq$. Continuity and $q(0)=\pi>0$ ensure that $q(\lambda)$
+is interior after shrinking the interval. Shrink it once more so that
+$1+\beta+\lambda>0$. Equation~\eqref{eq:pencil} yields the asserted
+level. If $q(\lambda)=\pi$ for $\lambda\ne0$, then
+$0=D\pi=\lambda A\pi$, impossible since $A\pi>0$.
+\end{proof}
+
+In particular, if $m\geq N+2$, every admissible perturbation has a
+positive-dimensional set at the original level $c_0$. If $m=N+1$,
+full row rank permits uniqueness at $c_0$, but never uniqueness across
+all levels. For example, with $N=2,m=3$, take
+\[
+ A=\begin{pmatrix}1&1&1\\1&1&1\end{pmatrix},\quad
+ D=\tfrac14\begin{pmatrix}1&0&-1\\0&1&-1\end{pmatrix},\quad
+ \pi=\tfrac13(1,1,1),\quad \beta=1,\quad f=(1,\gamma).
+\]
+Here $A,B>0$ and
+$q(\lambda)=((1+4\lambda)/3,(1+4\lambda)/3,(1-8\lambda)/3)$
+has the asserted level for $-1/4<\lambda<1/8$.
+
+\section{Sharp counts at equality}
+
+Suppose $N=m$ and $A$ is invertible. Put $M=A^{-1}D$, so that $M\pi=0$.
+Under (H1) and (H2), an insensitive $q$ cannot have $c=0$: by
+\eqref{eq:pencil}, that would give $Aq=0$. For $c\ne0$ the same equation is
+\[
+ Mq=\lambda q,\qquad \lambda=1/c-(1+\beta).
+\]
+Conversely, if $Mq=\lambda q$ for $q\in\simplex$, then the denominator
+of $C$ is $(1+\beta+\lambda)\sum_z q_z u_z(\gamma)$. Hence (H2) rules
+out $\lambda=-(1+\beta)$, and the level is $1/(1+\beta+\lambda)$.
+If $M$ has simple spectrum (all roots of its characteristic polynomial are
+distinct), a real eigenline contributes exactly one distribution when it
+meets $\simplex$ and none otherwise. This bounds the total by $m$.
+
+\begin{theorem}\label{thm:square}
+Fix $N=m\ge2$, a strictly positive invertible $A$, an interior prescribed
+distribution $\pi$ and $\beta>0$. Assume (H1), that all $f_\nu$ are
+nonnegative, and that at each $\gamma$ some $f_\nu(\gamma)>0$.
+For each $k\in\{1,\ldots,m\}$ there is a nonempty relatively open subset of
+$\mathcal D$ on which $B>0$, $A^{-1}D$ has distinct real eigenvalues, and
+there are exactly $k$ insensitive distributions in the closed simplex.
+All $k$ are interior and have distinct levels. These open sets can be
+chosen arbitrarily close to $D=0$.
+\end{theorem}
+\begin{proof}
+For $1\le i<m$ let $h_i=e_i-e_m$, where $e_i$ are the standard coordinate
+vectors. The $h_i$ form a basis of $H=\{x:\ones^Tx=0\}$; since
+$\ones^T\pi=1$, adjoining $\pi$ gives a basis of $\RR^m$. For sufficiently
+small $\varepsilon>0$, replace $h_i$ by $v_i=\pi+\varepsilon h_i$ for
+$1\le i<k$, and use $v_i=h_i$ for $k\le i<m$. The new vectors together
+with $\pi$ are again a basis: modulo $\RR\pi$ each $h_i$ is only rescaled.
+Exactly $k-1$ of the $v_i$ are strictly positive; the others have both
+a positive and a negative coordinate.
+
+Define $M_t$ on this basis by $M_t\pi=0$ and $M_tv_i=ti\,v_i$ for $t>0$.
+For $D_t=AM_t$, we have $D_t\pi=0$ and $D_t\to0$ as $t\to0^+$.
+For sufficiently small $t$, $B=\beta A+D_t>0$ and hence (H2) holds by
+the hypotheses on the $f_\nu$. The $k$ positive eigenlines yield the
+stated count; a mixed-sign line cannot meet even the boundary of the simplex.
+
+To see that the count persists, bracket each of the $m$ simple real roots
+of the characteristic polynomial by disjoint intervals with opposite signs
+at their endpoints. The signs persist for nearby matrices, giving one real
+root in each interval and exhausting the degree. These roots vary continuously
+at $M_t$ by taking the intervals arbitrarily small. At each root $M_t-\lambda I$
+has rank $m-1$, so a nonzero column of its adjugate gives a local continuous
+choice of spanning vector (with sign chosen at $M_t$). Strict positivity
+and the presence of two coordinates of opposite signs persist, as does
+$B>0$. The levels are distinct because the eigenvalues are distinct.
+Intersecting such neighborhoods with $\mathcal D$ gives the required open
+sets, in any given neighborhood of zero by choosing $t$ small enough.
+\end{proof}
+
+In particular there is no dense set of uniqueness perturbations and no
+dense set of nonuniqueness perturbations for the fixed data in
+Theorem~\ref{thm:square}. By contrast, a repeated eigenvalue may have an
+eigenspace of dimension greater than one; at $D=0$, the entire simplex is
+insensitive. The count bound uses simple spectrum.
+
+\section{An explicit two-site obstruction}
+
+\begin{proposition}\label{prop:two}
+There are fixed data with $N=m=2$ and a nonempty relatively open
+subset $U\subset\mathcal D$ such that every $D\in U$ is admissible,
+$A,B>0$, no column of $B$ is proportional to a column of $A$,
+and there is an interior distribution $q\ne\pi$ insensitive
+at a level different from $c_0$. Consequently no dense subset of
+$\mathcal D$ can have global uniqueness for these data.
+\end{proposition}
+\begin{proof}
+Take
+\[
+ A=\begin{pmatrix}1&2\\2&1\end{pmatrix},\quad
+ \pi=(1/2,1/2),\quad \beta=1,\quad f=(1,\gamma).
+\]
+These spectral functions are linearly independent: evaluating
+$x+y\gamma=0$ at $\gamma=1/3$ and $2/3$ gives $x=y=0$.
+Every $D\in\mathcal D$ has the form
+\[
+ D=\begin{pmatrix}a&-a\\b&-b\end{pmatrix}.
+\]
+These coordinates give a linear homeomorphism from $\RR^2$ to $\mathcal D$,
+with inverse $D\mapsto(D_{11},D_{21})$.
+Let $U$ be specified in these coordinates by
+\begin{equation}\label{eq:open}
+ 0<a<1,\quad 0<b<1,\quad a/2<b<2a,\quad a\ne b.
+\end{equation}
+It is open and contains $(a,b)=(1/2,3/4)$. Since
+\[
+ B=A+D=\begin{pmatrix}1+a&2-a\\2+b&1-b\end{pmatrix}>0
+\]
+and $f=(1,\gamma)>0$, admissibility holds. The four determinants
+$\det(B_{\cdot z},A_{\cdot w})$, in order $(z,w)=(1,1),(1,2),(2,1),(2,2)$,
+are $2a-b$, $a-2b-3$, $3-2a+b$ and $2b-a$. The first, third and fourth
+are positive and the second is negative by~\eqref{eq:open}, so no pair
+of columns is proportional. Put
+\[
+ q=\left(\frac{2b-a}{a+b},\frac{2a-b}{a+b}\right).
+\]
+The strict inequalities make both entries positive; their sum is one.
+If $q=\pi$, its first coordinate gives $2(2b-a)=a+b$, so $a=b$,
+a contradiction. Direct multiplication gives
+\[
+ Aq=\frac3{a+b}\binom{a}{b},\qquad
+ Dq=(b-a)\frac3{a+b}\binom{a}{b}=(b-a)Aq.
+\]
+Thus equation~\eqref{eq:pencil} yields
+$C(q,\gamma)=1/(2+b-a)\ne1/2=C(\pi,\gamma)$.
+Every dense subset of $\mathcal D$ meets its nonempty open subset $U$,
+so it contains a failure of global uniqueness.
+\end{proof}
+
+At $(a,b)=(1/2,3/4)$ the explicit values are
+\[
+ B=\begin{pmatrix}3/2&3/2\\11/4&1/4\end{pmatrix},\quad
+ q=(4/5,1/5),\quad C(q,\gamma)=4/9.
+\]
+The four column determinants at this point are $1/4,-4,11/4,1$.
+
+\section{Coverage}
+
+The strict range $N<m$ is covered by Theorem~\ref{thm:strict}.
+Theorem~\ref{thm:square} gives the simple-spectrum counts for invertible
+square amplitude matrices under the stated positivity hypotheses;
+Proposition~\ref{prop:two} gives an explicit obstruction at equality that
+also excludes proportional columns. Singular square matrices are not
+classified here. Vega Coso's Proposition~4.16 for $N>m$ is unchanged.
+The fixed-level statement in
+Lemma~\ref{lem:slice} explains why failure across all levels need not
+contradict uniqueness at the original level.
+
+The declaration
+\nolinkurl{D5.S3.ContinuousObservables.SpectralDualityUniquenessRefutation.result} in the
+\href{https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/ContinuousObservables/SpectralDualityUniquenessRefutation.lean}{pinned Lean source}
+proves the negation of the universal open-dense uniqueness assertion
+for $N\leq m$ using the two-site open family. The fixed-level dimension
+formula, strict-range theorem and square-case counting theorem have written proofs.
+The accompanying \texttt{verify.py} checks the two-site polynomial
+identities and specified finite rational examples in both dimension ranges;
+these finite examples do not replace the proofs for arbitrary matrices.
+
+\begin{thebibliography}{9}
+\bibitem{vega} J.~A. Vega Coso,
+\emph{Axioms and internal rigidity of spectral duality structures},
+arXiv:2610.16454v1 (12 October 2026), Sections~2.2, 4.6 and~9.
+\url{https://arxiv.org/abs/2610.16454v1}.
+\bibitem{friedland} S. Friedland,
+\emph{The Collatz--Wielandt quotient for some pairs of nonnegative operators},
+arXiv:1710.07402v1 (20 October 2017), p.~8, proof of Theorem~4.1(2)--(3).
+\url{https://arxiv.org/abs/1710.07402v1}.
+\bibitem{strang} G. Strang,
+\emph{Left and right inverses; pseudoinverse},
+MIT OpenCourseWare, 18.06SC Linear Algebra, Fall 2011, pp.~1--2.
+\url{https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/0550c89b69c99e97dcbf52074e293308_MIT18_06SCF11_Ses3.8sum.pdf}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0).
+\end{document}

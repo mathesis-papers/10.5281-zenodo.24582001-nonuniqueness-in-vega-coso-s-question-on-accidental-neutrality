@@ -1,0 +1,15 @@
+{
+  "id": "vega-coso-spectral-duality-uniqueness",
+  "revision": 3,
+  "problem_ids": ["vega-coso-spectral-duality-uniqueness"],
+  "topic": "Vega Coso's question on generic global uniqueness of insensitive distributions for N<=m",
+  "title": "Nonuniqueness in Vega Coso's question on accidental neutrality",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We answer Vega Coso's open question in Section 9, p. 18 of arXiv:2610.16454v1 in the negative: generic uniqueness of an insensitive distribution does not extend to N<=m. For 2<=N<m, every admissible perturbation has other interior insensitive distributions arbitrarily close to the prescribed one. At equality, for strictly positive invertible amplitude matrices and linearly independent nonnegative spectral functions with a positive function value at each parameter, every count from 1 to m occurs on a nonempty open set of admissible perturbations with simple spectrum.",
+  "summary": "Strict inequalities force local nonuniqueness. The invertible square case admits every simple-spectrum count from 1 to m on open sets under the stated spectral positivity hypotheses. An explicit two-site family gives a counterexample to the universal extension.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/ContinuousObservables/SpectralDualityUniquenessRefutation.lean"
+}
