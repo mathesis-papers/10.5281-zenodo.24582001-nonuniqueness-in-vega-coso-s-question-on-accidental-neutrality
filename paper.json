@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24582001",
     "current_version": 3,
     "doi": "10.5281/zenodo.24582002",
+    "kind": "note",
     "lean_source": {
       "revision": "92de86888730265f84e24d28bdb67546c543a966",
       "url": "https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/ContinuousObservables/SpectralDualityUniquenessRefutation.lean"
@@ -55,10 +56,12 @@
     "title": "Nonuniqueness in Vega Coso's question on accidental neutrality",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-27T08:37:06.233547207Z",
         "revision": "3",
-        "version": 3
+        "version": 3,
+        "version_label": null
       }
     ],
     "work": "vega-coso-spectral-duality-uniqueness"
