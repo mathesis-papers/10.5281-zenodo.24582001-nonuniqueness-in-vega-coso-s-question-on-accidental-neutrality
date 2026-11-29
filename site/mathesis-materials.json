@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "vega-coso-spectral-duality-uniqueness",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/vega-coso-spectral-duality-uniqueness",
-  "site_url": "https://papers.trureturing.org/vega-coso-spectral-duality-uniqueness/",
   "doi": "10.5281/zenodo.24582002",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/vega-coso-spectral-duality-uniqueness",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/vega-coso-spectral-duality-uniqueness/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "vega-coso-spectral-duality-uniqueness"
 }
