@@ -1,0 +1,327 @@
+    Nonuniqueness and sharp counts in Vega Coso’s question on
+                      accidental neutrality
+                          Haobo Ma                                       Wenlin Zhang
+                 ChronoAI Pte Ltd, Singapore                   National University of Singapore;
+                                                                ChronoAI Pte Ltd, Singapore
+
+                                             10 December 2026
+
+
+                                                    Abstract
+          We answer Vega Coso’s open question in Section 9, p. 18 of arXiv:2610.16454v1, restated
+      in Section 11 of arXiv:2612.04119v1, in the negative: generic uniqueness of an insensitive
+      distribution does not extend to N ≤ m. For 2 ≤ N < m, every admissible perturbation
+      has other interior insensitive distributions arbitrarily close to the prescribed one, either in
+      a ﬁxed-level aﬃne slice or on a curve with varying level. At equality, for a ﬁxed strictly
+      positive amplitude matrix of rank r = m or r = m − 1, and under the stated spectral
+      positivity and independence assumptions, each count from 1 to r occurs on relatively open
+      sets of perturbations arbitrarily close to zero. In corank one, the determinant pencil has
+      m − 1 ﬁnite roots oﬀ an explicit hyperplane; a basis construction makes the bounds sharp.
+
+
+1    The question and the matrix equation
+Vega Coso’s Proposition 4.16 proves generic global uniqueness when the number N of spectral
+modes exceeds the number m of sites [1, pp. 11–12]. Section 9 leaves N ≤ m open. The
+replacement paper [2, Proposition 6.16, Section 6.6 and Appendix A] retains the result for
+N > m and the question in Section 11. We show that the strict range has the opposite behavior:
+the prescribed interior distribution is never isolated among all insensitive distributions. At
+equality, the matrix pencil gives sharp counts for positive invertible amplitudes and for positive
+amplitudes of corank one. An explicit two-site family gives the simplest obstruction. This
+concerns accidental neutrality without a prescribed duality relation, as in Propositions 4.15–
+4.16 of [1] and Propositions 6.15–6.16 of [2], rather than the complete spectral duality structures
+of [1, Theorem 5.1].
+    Use the conventions of [1, Section 2.2, equations (1)–(2), and Section 4.6], equivalently [2,
+Section 3.3, equation (5) and Deﬁnition 3.6; Section 6.6 and Appendix A]. Let A be a strictly
+positive N × m real matrix, let π ∈ Rm have positive entries and 1T π = 1, and ﬁx β > 0. Put
+
+                           D = {D ∈ RN ×m : Dπ = 0},                     B = βA + D.
+
+For functions f1 , . . . , fN : (0, 1) → R, write
+
+                             ∑
+                             N                                 ∑
+                                                               N
+                                                                          (                 )
+                  uz (γ) =         fν (γ)Aνz ,   sz (γ) =            fν (γ) (1 + β)Aνz + Dνz .
+                             ν=1                               ν=1
+
+We call D admissible when sz (γ) > 0 for every z, γ; this is hypothesis (H2). A probability
+vector q ∈ ∆ = {q ≥ 0 : 1T q = 1} is insensitive at level c if
+                                        ∑
+                                           qz uz (γ)
+                             C(q, γ) := ∑z           =c              for all γ ∈ (0, 1).
+                                             z qz sz (γ)
+
+
+                                                           1
+Under (H1), the linear independence of the fν , this is equivalent to
+                                  (                       )
+                                      [1 − c(1 + β)]A − cD q = 0.                             (1)
+Indeed, the denominator is positive and the coeﬃcient of each fν in its diﬀerence from the
+numerator must vanish. Conversely, the matrix equation gives the functional identity even
+without (H1). Level c = 0 is impossible because Aq > 0. Thus under (H1)–(H2) the solutions
+are exactly the simplex points of ker(D − λA) for real λ, at level 1/(1 + β + λ). Indeed, on this
+                                      ∑
+kernel the denominator is (1 + β + λ) z qz uz (γ), so (H2) excludes λ = −(1 + β). In particular
+Dπ = 0 gives the level c0 = 1/(1 + β).
+
+
+2     All strict dimension inequalities
+Lemma 1. Assume (H1) and admissibility. The distributions insensitive at level c0 are exactly
+ker D ∩ ∆. Their aﬃne dimension is m − rank D − 1, and π is the unique such distribution if
+and only if rank D = m − 1.
+Proof. At c = c0 , equation (1) is Dq = 0. Let H = {x : 1T x = 0}. Since π ∈ ker D and
+1T π = 1,
+                                  ker D = Rπ ⊕ (ker D ∩ H).
+Thus the normalized kernel is π+(ker D∩H) and its dimension is dim ker D−1 = m−rank D−1.
+Because every coordinate of π is strictly positive, a neighborhood of π in that aﬃne space lies in
+the simplex. Intersecting with the simplex therefore preserves its aﬃne dimension. A positive
+dimension supplies distinct points arbitrarily close to π, while dimension zero gives just π.
+
+Theorem 2. Let 2 ≤ N < m, with A, π, β as above. For every admissible D ∈ D, there are
+interior insensitive distributions q 6= π arbitrarily close to π. More precisely:
+    1. If rank D ≤ m − 2, a nonconstant line segment through π consists of interior distributions
+       at level c0 .
+    2. If rank D = m − 1, necessarily N = m − 1, and there is a continuous curve of interior
+       distributions q(λ) for all suﬃciently small real λ, with
+                                                                               1
+                     q(0) = π,        Dq(λ) = λAq(λ),         C(q(λ), γ) =         .
+                                                                             1+β+λ
+       For λ 6= 0, q(λ) 6= π. This conclusion does not require (H1).
+Proof. In the ﬁrst case, ker D ∩ H contains a nonzero vector h by the dimension calculation in
+Lemma 1, which itself uses no condition on the functions. For suﬃciently small |t|, the vector
+q = π + th is strictly positive, normalized and in ker D. Equation (1) then gives its level c0 .
+    In the second case m − 1 ≤ N < m, so N = m − 1 and D has full row rank. The restriction
+D|H : H → RN is an isomorphism: its kernel is trivial since ker D = Rπ, and both spaces
+have dimension m − 1. Friedland [3, proof of Theorem 4.1(2)–(3), p. 8] uses invertible-block
+continuation and kernel variations in an optimization setting. Here we enforce normalization
+directly by choosing a right inverse with image in H. Start from, for instance, T = DT (DDT )−1
+[4, p. 1, “Right inverse”]. For completeness, DDT is invertible because y T DDT y = kDT yk2
+vanishes only when y = 0; hence DT = IN . Deﬁne an m × N matrix
+                                           R = T − π1T T.
+It satisﬁes DR = IN and 1T R = 0, and is therefore the inverse of D|H with values in H. Since
+Im − λRA is invertible at λ = 0, its determinant remains nonzero on some interval about zero.
+The adjugate formula makes its inverse continuous there. Set
+                                       q(λ) = (Im − λRA)−1 π.                                 (2)
+
+                                                  2
+The identity q = π + λRAq gives 1T q = 1 and Dq = λAq. Continuity and q(0) = π > 0 ensure
+that q(λ) is interior after shrinking the interval. Shrink it once more so that 1 + β + λ > 0.
+Equation (1) yields the asserted level. If q(λ) = π for λ 6= 0, then 0 = Dπ = λAπ, impossible
+since Aπ > 0.
+
+    In particular, if m ≥ N + 2, every admissible perturbation has a positive-dimensional set at
+the original level c0 . If m = N + 1, full row rank permits uniqueness at c0 , but never uniqueness
+across all levels. For example, with N = 2, m = 3, take
+             (         )              (         )
+               1 1 1                  1 0 −1
+        A=           ,       D = 14          ,        π = 13 (1, 1, 1),   β = 1,   f = (1, γ).
+               1 1 1                  0 1 −1
+
+Here A, B > 0 and q(λ) = ((1 + 4λ)/3, (1 + 4λ)/3, (1 − 8λ)/3) has the asserted level for −1/4 <
+λ < 1/8.
+
+
+3    Sharp counts at equality
+For invertible square amplitudes, put M = A−1 D, so that M π = 0. Under (H1) and (H2), an
+insensitive q cannot have c = 0: by (1), that would give Aq = 0. For c 6= 0 the same equation is
+
+                                M q = λq,       λ = 1/c − (1 + β).
+                                                                                   ∑
+Conversely, if M q = λq for q ∈ ∆, then the denominator of C is (1 + β + λ) z qz uz (γ). Hence
+(H2) rules out λ = −(1+β), and the level is 1/(1+β +λ). If M has simple spectrum (all roots of
+its characteristic polynomial are distinct), a real eigenline contributes exactly one distribution
+when it meets ∆ and none otherwise. This bounds the total by m.
+
+Theorem 3. Let N = m ≥ 2, r = rank A ∈ {m, m − 1}, and retain (H1). For each 1 ≤ k ≤ r,
+if all fj ≥ 0 and at least one is positive at each γ, there are nonempty relatively open subsets
+of D arbitrarily close to zero on which B > 0, the determinant det(D − λA) has degree r with
+simple real roots, and exactly k distributions in the closed simplex are insensitive. They are
+interior and have distinct levels.
+    More generally, for admissible D with degree r and simple roots, the count is at most r. If
+r = m − 1, let w, v 6= 0 span the right and left kernels of A respectively. Then the degree is
+m − 1 precisely when v T Dw 6= 0; the corresponding line at inﬁnity Rw does not meet ∆.
+
+Proof. For invertible A, the leading coeﬃcient is (−1)m det A. In corank one the coeﬃcient of
+λm vanishes. The coeﬃcient of λm−1 , obtained by taking one column from D and the rest from
+A, is (−1)m−1 tr(adj(A)D). The adjugate is nonzero by the existence of a nonzero (m − 1)-
+minor, and the identities A adj(A) = adj(A)A = 0 give adj(A) = awv T for some a 6= 0. In
+homogeneous coordinates [s : t] the pencil is tD − sA, with λ = s/t. When the degree is
+m − 1, its homogeneous determinant has a simple zero at [1 : 0]; the kernel there is Rw. Strict
+positivity of A forbids a nonzero nonnegative vector in ker A.
+    At a simple ﬁnite real root the kernel is a line. Otherwise all cofactors vanish, which by
+determinant diﬀerentiation also gives a zero derivative at the root. A real eigenline gives at
+most one simplex point, and a nonreal root gives none for real q ∈ ∆ with Aq 6= 0. This proves
+the upper bound.
+    For the construction, choose x1 = π, x2 , . . . , xr forming a basis if r = m, or forming a basis
+together with w if r = m − 1. Choose exactly k − 1 of x2 , . . . , xr strictly positive and all the
+others with at least one strictly positive and one strictly negative coordinate. At each step the
+required sign condition is a nonempty open set and therefore is not contained in the span of the
+already chosen vectors (including w in corank one). The initial choices are independent because
+Aπ > 0.
+
+                                                 3
+    For invertible A, one explicit choice recovers the same construction. Let hi = ei − em for
+1 ≤ i < m, where the ei are the standard coordinate vectors. These form a basis of H; together
+with π they form a basis of Rm . For small η > 0, choose xi+1 = π + ηhi for 1 ≤ i < k and
+xi+1 = hi for k ≤ i < m. Modulo Rπ each hi is only rescaled, so the vectors remain a basis.
+Exactly k of its lines meet the simplex, all at strictly positive vectors; the others have mixed
+signs.
+    The Axi form a basis of im A, since their only possible linear relation would put a nonzero
+combination of the xi in ker A.
+    For ε > 0, deﬁne D on this basis by
+
+      Dxi = (i − 1)εAxi     (1 ≤ i ≤ r),     Dw = εz     in corank one, for ﬁxed z ∈
+                                                                                   / im A.
+
+In the image basis (Axi ), extended by z in corank one, the pencil is diagonal with entries
+(i − 1)ε − λ, and one additional entry ε in corank one. This gives exactly the stipulated roots
+and lines. In particular v T Dw 6= 0 is attainable on D, so it excludes just a proper hyperplane
+there. The strictly positive lines give k interior points; mixed signs exclude even the boundary.
+The chosen D tends to zero with ε, so B > 0 for small ε, which implies (H2) under the spectral
+positivity hypotheses.
+    For persistence, bracket each of the r roots by a disjoint interval whose endpoints have
+opposite determinant signs. Small perturbations in D preserve the degree, these signs, and
+B > 0. There is one real root in each interval and none elsewhere by the degree; shrinking the
+intervals shows continuity. At each root a nonzero column of the pencil’s adjugate supplies a
+continuous local kernel vector, with its sign chosen at the constructed point. Strict positivity or
+a pair of opposite signs then persists. Distinct roots give distinct levels, and the neighborhoods
+can be taken as close to zero as desired.
+
+    For the ﬁxed invertible data in Theorem 3, neither the uniqueness perturbations nor the
+nonuniqueness perturbations are dense: the open set for k = 2 excludes density of the former,
+and that for k = 1 excludes density of the latter. A repeated eigenvalue may have an eigenspace
+of dimension greater than one; at D = 0, the entire simplex is insensitive. The ﬁnite-count
+bound uses simple roots.
+
+
+4    Exceptional corank-one perturbations
+Proposition 4. In the corank-one case, if D is admissible and Dw = 0, there is a nonconstant
+interior segment of insensitive distributions through π at level c0 .
+
+Proof. The vector h = w − (1T w)π is nonzero and belongs to H ∩ ker D. Thus π + th ∈ ∆ for
+all suﬃciently small |t|, and D(π + th) = 0.
+
+The condition v T Dw = 0 alone does not force a continuum. For m = 3, take the domain and
+image bases (π, x2 , w) and (Aπ, Ax2 , z) as above. Deﬁne Dπ = 0, Dx2 = εz, and Dw =( εAx2).
+Then v T Dw = 0 but Dw 6= 0. In these bases the pencil has a scalar block −λ and a block −λ     ε
+                                                                                              ε 0 ,
+so zero is the only ﬁnite root and its kernel is Rπ. For small ε > 0 this is an admissible example
+under the spectral positivity hypothesis of Theorem 3. A continuum across diﬀerent levels is
+also possible                                          11
+       (      )on the hyperplane. With m = 2, A = ( 1 1 ), π = (1/2, 1/2), β = 1, f = (1, γ) and
+D = 21 11 −1
+           −1 , v Dw = 0 but Dw 6= 0 for v = w = (1, −1) . Here Dq = (q1 − 1/2)Aq, so the
+                  T                                           T
+
+whole simplex is insensitive across varying levels, but each level realized in the simplex has just
+one distribution.
+
+
+
+
+                                                4
+5    An explicit two-site obstruction
+Proposition 5. There are ﬁxed data with N = m = 2 and a nonempty relatively open subset
+U ⊂ D such that every D ∈ U is admissible, A, B > 0, no column of B is proportional to a
+column of A, and there is an interior distribution q 6= π insensitive at a level diﬀerent from c0 .
+Consequently no dense subset of D can have global uniqueness for these data.
+
+Proof. Take                 (      )
+                                1 2
+                       A=           ,    π = (1/2, 1/2),          β = 1,     f = (1, γ).
+                                2 1
+These spectral functions are linearly independent: evaluating x + yγ = 0 at γ = 1/3 and 2/3
+gives x = y = 0. Every D ∈ D has the form
+                                                   (          )
+                                                    a −a
+                                             D=          .
+                                                    b −b
+
+These coordinates give a linear homeomorphism from R2 to D, with inverse D 7→ (D11 , D21 ).
+Let U be speciﬁed in these coordinates by
+
+                          0 < a < 1,    0 < b < 1,         a/2 < b < 2a,        a 6= b.              (3)
+
+It is open and contains (a, b) = (1/2, 3/4). Since
+                                                   (                   )
+                                                       1+a 2−a
+                                 B =A+D =                                  >0
+                                                       2+b 1−b
+
+and f = (1, γ) > 0, admissibility holds. The four determinants det(B·z , A·w ), in order (z, w) =
+(1, 1), (1, 2), (2, 1), (2, 2), are 2a − b, a − 2b − 3, 3 − 2a + b and 2b − a. The ﬁrst, third and fourth
+are positive and the second is negative by (3), so no pair of columns is proportional. Put
+                                             (                     )
+                                                 2b − a 2a − b
+                                        q=             ,       .
+                                                 a+b a+b
+The strict inequalities make both entries positive; their sum is one. If q = π, its ﬁrst coordinate
+gives 2(2b − a) = a + b, so a = b, a contradiction. Direct multiplication gives
+                                 ( )                                   ( )
+                          3  a                             3  a
+                    Aq =       ,             Dq = (b − a)                    = (b − a)Aq.
+                         a+b b                            a+b b
+
+Thus equation (1) yields C(q, γ) = 1/(2 + b − a) 6= 1/2 = C(π, γ). Every dense subset of D
+meets its nonempty open subset U , so it contains a failure of global uniqueness.
+
+    At (a, b) = (1/2, 3/4) the explicit values are
+                            (            )
+                              3/2 3/2
+                      B=               ,         q = (4/5, 1/5),       C(q, γ) = 4/9.
+                              11/4 1/4
+
+The four column determinants at this point are 1/4, −4, 11/4, 1.
+
+
+
+
+                                                       5
+6    Coverage
+The strict range N < m is covered by Theorem 2. Theorem 3 gives the simple-spectrum
+counts for invertible square amplitude matrices, and for corank-one square amplitudes, under
+the stated positivity hypotheses; Proposition 5 gives an explicit obstruction at equality that also
+excludes proportional columns. Square matrices of rank at most m − 2 are not classiﬁed here.
+Section 4 treats two diﬀerent behaviors on the exceptional corank-one hyperplane. Vega Coso’s
+Proposition 4.16, equivalently Proposition 6.16 of [2], for N > m is unchanged. The ﬁxed-level
+statement in Lemma 1 explains why failure across all levels need not contradict uniqueness at
+the original level.
+    Juan Antonio Vega Coso identiﬁed the corank-one determinant coeﬃcient and the ﬁnite-
+root bound, observed the sharp range numerically, and independently checked the two-site
+counterexample.
+    The declaration D5.S3.ContinuousObservables.SpectralDualityUniquenessRefut
+ation.result in the pinned Lean source proves the negation of the universal open-dense
+uniqueness assertion for N ≤ m using the two-site open family. The ﬁxed-level dimension
+formula, strict-range theorem, square-case counting theorem and exceptional-locus arguments
+have written proofs. The accompanying verify.py checks the two-site polynomial identities
+and speciﬁed ﬁnite rational examples in the rectangular, invertible square and corank-one square
+cases, together with the exceptional controls; these ﬁnite examples do not replace the proofs for
+arbitrary matrices.
+
+
+References
+[1] J. A. Vega Coso, Axioms and internal rigidity of spectral duality structures,
+    arXiv:2610.16454v1 (12 October 2026), Sections 2.2, 4.6 and 9. https://arxiv.org/ab
+    s/2610.16454v1.
+
+[2] J. A. Vega Coso, Spectral duality structures: skeletons, axioms and the category of skeletons,
+    arXiv:2612.04119v1 (2 December 2026), Sections 3.3, 6.6, 11 and Appendix A. https:
+    //arxiv.org/abs/2612.04119v1.
+
+[3] S. Friedland, The Collatz–Wielandt quotient for some pairs of nonnegative operators,
+    arXiv:1710.07402v1 (20 October 2017), p. 8, proof of Theorem 4.1(2)–(3). https://ar
+    xiv.org/abs/1710.07402v1.
+
+[4] G. Strang, Left and right inverses; pseudoinverse, MIT OpenCourseWare, 18.06SC Linear
+    Algebra, Fall 2011, pp. 1–2. https://ocw.mit.edu/courses/18-06sc-linear-algebra-f
+    all-2011/0550c89b69c99e97dcbf52074e293308_MIT18_06SCF11_Ses3.8sum.pdf.
+
+Copyright © 2026 Haobo Ma and Wenlin Zhang. Licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).
+
+
+
+
+                                                6
+

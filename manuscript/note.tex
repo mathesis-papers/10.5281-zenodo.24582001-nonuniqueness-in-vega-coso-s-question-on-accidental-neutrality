@@ -4,7 +4,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage[colorlinks=true,allcolors=blue]{hyperref}
 \usepackage{xurl}
-\hypersetup{pdftitle={Nonuniqueness in Vega Coso's question on accidental neutrality},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Spectral duality; insensitive distributions; CC BY 4.0}}
+\hypersetup{pdftitle={Nonuniqueness and sharp counts in Vega Coso's question on accidental neutrality},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Spectral duality; insensitive distributions; CC BY 4.0}}
 
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -12,47 +12,55 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
+\newcommand{\Dcal}{\mathcal D}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\im}{\operatorname{im}}
 \newcommand{\RR}{\mathbb{R}}
 \newcommand{\ones}{\mathbf{1}}
 \newcommand{\simplex}{\overline{\Delta}}
 
-\title{Nonuniqueness in Vega Coso's question on accidental neutrality}
+\title{Nonuniqueness and sharp counts in Vega Coso's question on accidental neutrality}
 \author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
 \and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
-\date{26 November 2026}
+\date{10 December 2026}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We answer Vega Coso's open question in Section~9, p.~18 of arXiv:2610.16454v1
-in the negative: generic uniqueness of an insensitive distribution does not
-extend to $N\leq m$.
-For $N<m$, every admissible perturbation has other interior insensitive
-distributions arbitrarily close to the prescribed one. Depending on its
-rank, these lie either in a fixed-level affine slice or on a curve with
-varying level. At equality, for positive invertible amplitude matrices and
-linearly independent nonnegative spectral functions with at least one
-positive value at each parameter, each count from $1$ to $m$ occurs on a
-nonempty open set of admissible perturbations with simple real spectrum.
-The count comes from the nonnegative eigenlines of the matrix pencil.
+We answer Vega Coso's open question in Section~9, p.~18 of arXiv:2610.16454v1,
+restated in Section~11 of arXiv:2612.04119v1, in the negative:
+generic uniqueness of an insensitive distribution does not extend to $N\leq m$.
+For $2\leq N<m$, every admissible perturbation has other interior insensitive
+distributions arbitrarily close to the prescribed one, either in a fixed-level
+affine slice or on a curve with varying level. At equality, for a fixed strictly
+positive amplitude matrix of rank $r=m$ or $r=m-1$, and under the stated spectral
+positivity and independence assumptions, each count from $1$ to $r$ occurs on
+relatively open sets of perturbations arbitrarily close to zero. In corank one,
+the determinant pencil has $m-1$ finite roots off an explicit hyperplane;
+a basis construction makes the bounds sharp.
 \end{abstract}
 
 \section{The question and the matrix equation}
 
 Vega Coso's Proposition~4.16 proves generic global uniqueness when the
 number $N$ of spectral modes exceeds the number $m$ of sites
-\cite[pp.~11--12]{vega}. Section~9 leaves $N\leq m$ open. We show that
-the strict range has the opposite behavior: the prescribed interior
+\cite[pp.~11--12]{vega}. Section~9 leaves $N\leq m$ open. The replacement
+paper \cite[Proposition~6.16, Section~6.6 and Appendix~A]{veganew}
+retains the result for $N>m$ and the question in Section~11.
+We show that the strict range has the opposite behavior: the prescribed interior
 distribution is never isolated among all insensitive distributions.
-At equality, an eigenline argument shows why both uniqueness and
-nonuniqueness can persist under perturbation; an explicit two-site family
-gives the simplest obstruction. This concerns the setting without a prescribed duality
-relation, as in Propositions~4.15--4.16, not the complete spectral duality
-structures of the source's Theorem~5.1.
+At equality, the matrix pencil gives sharp counts for positive invertible
+amplitudes and for positive amplitudes of corank one. An explicit two-site
+family gives the simplest obstruction. This concerns accidental neutrality
+without a prescribed duality relation, as in Propositions~4.15--4.16 of
+\cite{vega} and Propositions~6.15--6.16 of \cite{veganew}, rather than the
+complete spectral duality structures of \cite[Theorem~5.1]{vega}.
 
 Use the conventions of \cite[Section~2.2, equations~(1)--(2), and
-Section~4.6]{vega}. Let $A$ be a strictly positive $N\times m$ real matrix,
+Section~4.6]{vega}, equivalently \cite[Section~3.3, equation~(5) and
+Definition~3.6; Section~6.6 and Appendix~A]{veganew}. Let $A$ be a strictly positive $N\times m$ real matrix,
 let $\pi\in\RR^m$ have positive entries and $\ones^T\pi=1$, and fix
 $\beta>0$. Put
 \[
@@ -78,7 +86,12 @@ Under (H1), the linear independence of the $f_\nu$, this is equivalent to
 Indeed, the denominator is positive and the coefficient of each
 $f_\nu$ in its difference from the numerator must vanish. Conversely,
 the matrix equation gives the functional identity even without (H1).
-In particular $D\pi=0$ gives the level $c_0=1/(1+\beta)$.
+Level $c=0$ is impossible because $Aq>0$. Thus under (H1)--(H2) the
+solutions are exactly the simplex points of $\ker(D-\lambda A)$ for real
+$\lambda$, at level $1/(1+\beta+\lambda)$. Indeed, on this kernel the
+denominator is $(1+\beta+\lambda)\sum_z q_z u_z(\gamma)$, so (H2)
+excludes $\lambda=-(1+\beta)$. In particular $D\pi=0$ gives the level
+$c_0=1/(1+\beta)$.
 
 \section{All strict dimension inequalities}
 
@@ -127,7 +140,9 @@ $q=\pi+th$ is strictly positive, normalized and in $\ker D$. Equation~
 \eqref{eq:pencil} then gives its level $c_0$.
 
 In the second case $m-1\leq N<m$, so $N=m-1$ and $D$ has full row
-rank. Friedland \cite[proof of Theorem~4.1(2)--(3), p.~8]{friedland}
+rank. The restriction $D|_H:H\to\RR^N$ is an isomorphism: its kernel
+is trivial since $\ker D=\RR\pi$, and both spaces have dimension $m-1$.
+Friedland \cite[proof of Theorem~4.1(2)--(3), p.~8]{friedland}
 uses invertible-block continuation and kernel variations in an
 optimization setting. Here we enforce normalization directly by choosing
 a right inverse with image in $H$. Start from, for instance,
@@ -138,7 +153,8 @@ Define an $m\times N$ matrix
 \[
  R=T-\pi\ones^TT.
 \]
-It satisfies $DR=I_N$ and $\ones^TR=0$. Since $I_m-\lambda RA$
+It satisfies $DR=I_N$ and $\ones^TR=0$, and is therefore the inverse
+of $D|_H$ with values in $H$. Since $I_m-\lambda RA$
 is invertible at $\lambda=0$, its determinant remains nonzero on
 some interval about zero. The adjugate formula makes its inverse
 continuous there. Set
@@ -168,7 +184,7 @@ has the asserted level for $-1/4<\lambda<1/8$.
 
 \section{Sharp counts at equality}
 
-Suppose $N=m$ and $A$ is invertible. Put $M=A^{-1}D$, so that $M\pi=0$.
+For invertible square amplitudes, put $M=A^{-1}D$, so that $M\pi=0$.
 Under (H1) and (H2), an insensitive $q$ cannot have $c=0$: by
 \eqref{eq:pencil}, that would give $Aq=0$. For $c\ne0$ the same equation is
 \[
@@ -182,49 +198,114 @@ distinct), a real eigenline contributes exactly one distribution when it
 meets $\simplex$ and none otherwise. This bounds the total by $m$.
 
 \begin{theorem}\label{thm:square}
-Fix $N=m\ge2$, a strictly positive invertible $A$, an interior prescribed
-distribution $\pi$ and $\beta>0$. Assume (H1), that all $f_\nu$ are
-nonnegative, and that at each $\gamma$ some $f_\nu(\gamma)>0$.
-For each $k\in\{1,\ldots,m\}$ there is a nonempty relatively open subset of
-$\mathcal D$ on which $B>0$, $A^{-1}D$ has distinct real eigenvalues, and
-there are exactly $k$ insensitive distributions in the closed simplex.
-All $k$ are interior and have distinct levels. These open sets can be
-chosen arbitrarily close to $D=0$.
+Let \(N=m\ge2\), \(r=\rank A\in\{m,m-1\}\), and retain (H1). For each
+\(1\le k\le r\), if all \(f_j\ge0\) and at least one is positive at each
+\(\gamma\), there are nonempty relatively open subsets of \(\Dcal\) arbitrarily
+close to zero on which \(B>0\), the determinant \(\det(D-\lambda A)\) has degree
+\(r\) with simple real roots, and exactly \(k\) distributions in the closed
+simplex are insensitive. They are interior and have distinct levels.
+
+More generally, for admissible \(D\) with degree \(r\) and simple roots, the count
+is at most \(r\). If \(r=m-1\), let \(w,v\ne0\) span the right and left kernels
+of \(A\) respectively. Then the degree is \(m-1\) precisely when \(v^TDw\ne0\);
+the corresponding line at infinity \(\mathbb Rw\) does not meet \(\simplex\).
 \end{theorem}
 \begin{proof}
-For $1\le i<m$ let $h_i=e_i-e_m$, where $e_i$ are the standard coordinate
-vectors. The $h_i$ form a basis of $H=\{x:\ones^Tx=0\}$; since
-$\ones^T\pi=1$, adjoining $\pi$ gives a basis of $\RR^m$. For sufficiently
-small $\varepsilon>0$, replace $h_i$ by $v_i=\pi+\varepsilon h_i$ for
-$1\le i<k$, and use $v_i=h_i$ for $k\le i<m$. The new vectors together
-with $\pi$ are again a basis: modulo $\RR\pi$ each $h_i$ is only rescaled.
-Exactly $k-1$ of the $v_i$ are strictly positive; the others have both
-a positive and a negative coordinate.
+For invertible \(A\), the leading coefficient is \((-1)^m\det A\). In corank one
+the coefficient of \(\lambda^m\) vanishes. The coefficient of \(\lambda^{m-1}\), obtained
+by taking one column from \(D\) and the rest from \(A\), is
+\((-1)^{m-1}\operatorname{tr}(\adj(A)D)\).
+The adjugate is nonzero by the existence of a nonzero \((m-1)\)-minor, and the
+identities \(A\adj(A)=\adj(A)A=0\) give \(\adj(A)=a wv^T\) for some \(a\ne0\).
+In homogeneous coordinates \([s:t]\) the pencil is \(tD-sA\), with \(\lambda=s/t\).
+When the degree is \(m-1\), its homogeneous determinant has a simple zero at
+\([1:0]\); the kernel there is \(\mathbb Rw\). Strict positivity of \(A\) forbids
+a nonzero nonnegative vector in \(\ker A\).
 
-Define $M_t$ on this basis by $M_t\pi=0$ and $M_tv_i=ti\,v_i$ for $t>0$.
-For $D_t=AM_t$, we have $D_t\pi=0$ and $D_t\to0$ as $t\to0^+$.
-For sufficiently small $t$, $B=\beta A+D_t>0$ and hence (H2) holds by
-the hypotheses on the $f_\nu$. The $k$ positive eigenlines yield the
-stated count; a mixed-sign line cannot meet even the boundary of the simplex.
+At a simple finite real root the kernel is a line. Otherwise all cofactors vanish,
+which by determinant differentiation also gives a zero derivative at the root.
+A real eigenline gives at most one simplex point, and a nonreal root gives none
+for real \(q\in\simplex\) with \(Aq\ne0\). This proves the upper bound.
 
-To see that the count persists, bracket each of the $m$ simple real roots
-of the characteristic polynomial by disjoint intervals with opposite signs
-at their endpoints. The signs persist for nearby matrices, giving one real
-root in each interval and exhausting the degree. These roots vary continuously
-at $M_t$ by taking the intervals arbitrarily small. At each root $M_t-\lambda I$
-has rank $m-1$, so a nonzero column of its adjugate gives a local continuous
-choice of spanning vector (with sign chosen at $M_t$). Strict positivity
-and the presence of two coordinates of opposite signs persist, as does
-$B>0$. The levels are distinct because the eigenvalues are distinct.
-Intersecting such neighborhoods with $\mathcal D$ gives the required open
-sets, in any given neighborhood of zero by choosing $t$ small enough.
+For the construction, choose \(x_1=\pi,x_2,\ldots,x_r\) forming a basis if \(r=m\),
+or forming a basis together with \(w\) if \(r=m-1\). Choose exactly \(k-1\) of
+\(x_2,\ldots,x_r\) strictly positive and all the others with at least one strictly
+positive and one strictly negative coordinate. At each step the required sign
+condition is a nonempty open set and therefore is not contained in the span of
+the already chosen vectors (including \(w\) in corank one). The initial choices
+are independent because \(A\pi>0\).
+
+For invertible $A$, one explicit choice recovers the same construction.
+Let $h_i=e_i-e_m$ for $1\leq i<m$, where the $e_i$ are the standard
+coordinate vectors. These form a basis of $H$; together with $\pi$ they
+form a basis of $\RR^m$. For small $\eta>0$, choose
+$x_{i+1}=\pi+\eta h_i$ for $1\leq i<k$ and $x_{i+1}=h_i$ for
+$k\leq i<m$. Modulo $\RR\pi$ each $h_i$ is only rescaled, so the
+vectors remain a basis. Exactly $k$ of its lines meet the simplex,
+all at strictly positive vectors; the others have mixed signs.
+
+The \(Ax_i\) form a basis of \(\im A\),
+since their only possible linear relation would put a nonzero combination of
+the \(x_i\) in \(\ker A\).
+
+For \(\varepsilon>0\), define \(D\) on this basis by
+\[
+ Dx_i=(i-1)\varepsilon Ax_i\quad(1\le i\le r),\qquad
+ Dw=\varepsilon z\quad\text{in corank one, for fixed }z\notin\im A.
+\]
+In the image basis \((Ax_i)\), extended by \(z\) in corank one, the pencil is
+diagonal with entries \((i-1)\varepsilon-\lambda\), and one additional entry
+\(\varepsilon\) in corank one. This gives exactly the stipulated roots and lines.
+In particular \(v^TDw\ne0\) is attainable on \(\Dcal\), so it excludes just a
+proper hyperplane there. The strictly positive lines give \(k\) interior points;
+mixed signs exclude even the boundary. The chosen \(D\) tends to zero with
+\(\varepsilon\), so \(B>0\) for small \(\varepsilon\), which implies (H2) under
+the spectral positivity hypotheses.
+
+For persistence, bracket each of the \(r\) roots by a disjoint interval whose
+endpoints have opposite determinant signs. Small perturbations in \(\Dcal\)
+preserve the degree, these signs, and \(B>0\). There is one real root in each
+interval and none elsewhere by the degree; shrinking the intervals shows
+continuity. At each root a nonzero column of the pencil's adjugate supplies a
+continuous local kernel vector, with its sign chosen at the constructed point.
+Strict positivity or a pair of opposite signs then persists. Distinct roots
+give distinct levels, and the neighborhoods can be taken as close to zero as
+desired.
 \end{proof}
 
-In particular there is no dense set of uniqueness perturbations and no
-dense set of nonuniqueness perturbations for the fixed data in
-Theorem~\ref{thm:square}. By contrast, a repeated eigenvalue may have an
-eigenspace of dimension greater than one; at $D=0$, the entire simplex is
-insensitive. The count bound uses simple spectrum.
+For the fixed invertible data in Theorem~\ref{thm:square}, neither the
+uniqueness perturbations nor the nonuniqueness perturbations are dense:
+the open set for $k=2$ excludes density of the former, and that for $k=1$
+excludes density of the latter. A repeated eigenvalue may have an eigenspace
+of dimension greater than one; at $D=0$, the entire simplex is insensitive.
+The finite-count bound uses simple roots.
+
+\section{Exceptional corank-one perturbations}
+
+\begin{proposition}\label{prop:segment}
+In the corank-one case, if \(D\) is admissible and \(Dw=0\), there is a
+nonconstant interior segment of insensitive distributions through \(\pi\) at
+level \(c_0\).
+\end{proposition}
+\begin{proof}
+The vector \(h=w-(\ones^Tw)\pi\) is nonzero and belongs to \(H\cap\ker D\).
+Thus \(\pi+th\in\simplex\) for all sufficiently small \(|t|\), and \(D(\pi+th)=0\).
+\end{proof}
+\noindent The condition \(v^TDw=0\) alone does not force a continuum. For \(m=3\),
+take the domain and image bases \((\pi,x_2,w)\) and \((A\pi,Ax_2,z)\) as above.
+Define \(D\pi=0\), \(Dx_2=\varepsilon z\), and \(Dw=\varepsilon Ax_2\).
+Then \(v^TDw=0\) but \(Dw\ne0\). In these bases the pencil has a scalar block
+\(-\lambda\) and a block \(\left(\begin{smallmatrix}-\lambda&\varepsilon\\\varepsilon&0\end{smallmatrix}\right)\),
+so zero is the only finite root and its kernel is \(\mathbb R\pi\).
+For small \(\varepsilon>0\) this is an admissible example under the spectral
+positivity hypothesis of Theorem~\ref{thm:square}. A continuum across different
+levels is also possible on the hyperplane. With \(m=2\),
+\(A=\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)\),
+\(\pi=(1/2,1/2)\), \(\beta=1\), \(f=(1,\gamma)\) and
+\(D=\tfrac12\left(\begin{smallmatrix}1&-1\\1&-1\end{smallmatrix}\right)\),
+\(v^TDw=0\) but \(Dw\ne0\) for \(v=w=(1,-1)^T\). Here
+\(Dq=(q_1-1/2)Aq\), so the whole simplex is insensitive \emph{across varying
+levels}, but each level realized in the simplex has just one distribution.
 
 \section{An explicit two-site obstruction}
 
@@ -290,22 +371,28 @@ The four column determinants at this point are $1/4,-4,11/4,1$.
 
 The strict range $N<m$ is covered by Theorem~\ref{thm:strict}.
 Theorem~\ref{thm:square} gives the simple-spectrum counts for invertible
-square amplitude matrices under the stated positivity hypotheses;
+square amplitude matrices, and for corank-one square amplitudes, under the stated positivity hypotheses;
 Proposition~\ref{prop:two} gives an explicit obstruction at equality that
-also excludes proportional columns. Singular square matrices are not
-classified here. Vega Coso's Proposition~4.16 for $N>m$ is unchanged.
+also excludes proportional columns. Square matrices of rank at most $m-2$ are not classified here.
+Section~4 treats two different behaviors on the exceptional corank-one hyperplane. Vega Coso's Proposition~4.16, equivalently Proposition~6.16 of \cite{veganew}, for $N>m$ is unchanged.
 The fixed-level statement in
 Lemma~\ref{lem:slice} explains why failure across all levels need not
 contradict uniqueness at the original level.
+
+Juan Antonio Vega Coso identified the corank-one determinant coefficient and
+the finite-root bound, observed the sharp range numerically, and independently
+checked the two-site counterexample.
 
 The declaration
 \nolinkurl{D5.S3.ContinuousObservables.SpectralDualityUniquenessRefutation.result} in the
 \href{https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/ContinuousObservables/SpectralDualityUniquenessRefutation.lean}{pinned Lean source}
 proves the negation of the universal open-dense uniqueness assertion
 for $N\leq m$ using the two-site open family. The fixed-level dimension
-formula, strict-range theorem and square-case counting theorem have written proofs.
+formula, strict-range theorem, square-case counting theorem and exceptional-locus
+arguments have written proofs.
 The accompanying \texttt{verify.py} checks the two-site polynomial
-identities and specified finite rational examples in both dimension ranges;
+identities and specified finite rational examples in the rectangular, invertible
+square and corank-one square cases, together with the exceptional controls;
 these finite examples do not replace the proofs for arbitrary matrices.
 
 \begin{thebibliography}{9}
@@ -313,6 +400,10 @@ these finite examples do not replace the proofs for arbitrary matrices.
 \emph{Axioms and internal rigidity of spectral duality structures},
 arXiv:2610.16454v1 (12 October 2026), Sections~2.2, 4.6 and~9.
 \url{https://arxiv.org/abs/2610.16454v1}.
+\bibitem{veganew} J.~A. Vega Coso,
+\emph{Spectral duality structures: skeletons, axioms and the category of skeletons},
+arXiv:2612.04119v1 (2 December 2026), Sections~3.3, 6.6, 11 and Appendix~A.
+\url{https://arxiv.org/abs/2612.04119v1}.
 \bibitem{friedland} S. Friedland,
 \emph{The Collatz--Wielandt quotient for some pairs of nonnegative operators},
 arXiv:1710.07402v1 (20 October 2017), p.~8, proof of Theorem~4.1(2)--(3).
@@ -324,6 +415,7 @@ MIT OpenCourseWare, 18.06SC Linear Algebra, Fall 2011, pp.~1--2.
 \end{thebibliography}
 
 \smallskip
-\noindent\small Licensed under Creative Commons Attribution 4.0 International
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International
 (CC BY 4.0).
 \end{document}

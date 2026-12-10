@@ -1,5 +1,10 @@
 {
   "arithmetic": "Exact integers and fractions.Fraction; sparse polynomial coefficients",
+  "corank_one": {
+    "dimensions": "2<=N=m<=7; k=1,...,m-1; A=11^T+diag(1,...,1,0,0); beta=1",
+    "exceptional_controls": "The corank-one m=3 unique finite-root example and four rational points of the m=2 varying-level simplex.",
+    "rational_count_witnesses": 21
+  },
   "coverage": "Polynomial identities and finite rational examples; arbitrary-parameter arguments are in the note.",
   "result": "ALL_CHECKS_OK",
   "square_range": {

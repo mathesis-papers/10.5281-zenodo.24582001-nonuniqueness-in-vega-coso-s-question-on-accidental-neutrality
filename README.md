@@ -1,19 +1,17 @@
-# Nonuniqueness in Vega Coso's question on accidental neutrality
+# Nonuniqueness and sharp counts in Vega Coso's question on accidental neutrality
 
 **Authors:** Haobo Ma, Wenlin Zhang
 
-We answer Vega Coso's open question in Section 9, p. 18 of arXiv:2610.16454v1 in the negative: generic uniqueness of an insensitive distribution does not extend to N<=m. For 2<=N<m, every admissible perturbation has other interior insensitive distributions arbitrarily close to the prescribed one. At equality, for strictly positive invertible amplitude matrices and linearly independent nonnegative spectral functions with a positive function value at each parameter, every count from 1 to m occurs on a nonempty open set of admissible perturbations with simple spectrum.
+We answer Vega Coso's open question in Section 9, p. 18 of arXiv:2610.16454v1, restated in Section 11 of arXiv:2612.04119v1, in the negative: generic uniqueness of an insensitive distribution does not extend to N<=m. For 2<=N<m, every admissible perturbation has other interior insensitive distributions arbitrarily close to the prescribed one, either in a fixed-level affine slice or on a curve with varying level. At equality, for a fixed strictly positive amplitude matrix of rank r=m or r=m-1, and under the stated spectral positivity and independence assumptions, each count from 1 to r occurs on relatively open sets of perturbations arbitrarily close to zero. In corank one, the determinant pencil has m-1 finite roots off an explicit hyperplane; a basis construction makes the bounds sharp.
 
 - PDF: [frozen public file](paper.pdf)
-- DOI: [https://doi.org/10.5281/zenodo.24582002](https://doi.org/10.5281/zenodo.24582002)
-- Concept DOI: [https://doi.org/10.5281/zenodo.24582001](https://doi.org/10.5281/zenodo.24582001)
 - License: CC-BY-4.0
-- Version: 3
-- Mathesis record: [vega-coso-spectral-duality-uniqueness](https://mathesis-omega-research.apps.chrono-ai.fun/papers/vega-coso-spectral-duality-uniqueness?version=3)
+- Version: 4
+- Mathesis record: [vega-coso-spectral-duality-uniqueness](https://mathesis-omega-research.apps.chrono-ai.fun/papers/vega-coso-spectral-duality-uniqueness?version=4)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Nonuniqueness in Vega Coso's question on accidental neutrality. Mathesis, version 3. https://doi.org/10.5281/zenodo.24582002
+Haobo Ma, Wenlin Zhang (2026). Nonuniqueness and sharp counts in Vega Coso's question on accidental neutrality. Mathesis, version 4. https://mathesis-omega-research.apps.chrono-ai.fun/papers/vega-coso-spectral-duality-uniqueness?version=4
 
 ## Statement progress
 
@@ -23,6 +21,7 @@ Haobo Ma, Wenlin Zhang (2026). Nonuniqueness in Vega Coso's question on accident
 | Theorem (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/ContinuousObservables/SpectralDualityUniquenessRefutation.lean) | No public receipt |
 | Theorem (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/ContinuousObservables/SpectralDualityUniquenessRefutation.lean) | No public receipt |
 | Proposition (s4) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/ContinuousObservables/SpectralDualityUniquenessRefutation.lean) | No public receipt |
+| Proposition (s5) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/ContinuousObservables/SpectralDualityUniquenessRefutation.lean) | No public receipt |
 
 ## Prove a result from this paper
 

@@ -1,0 +1,36 @@
+{
+  "arithmetic": "Exact integers and fractions.Fraction; sparse polynomial coefficients",
+  "corank_one": {
+    "dimensions": "2<=N=m<=7; k=1,...,m-1; A=11^T+diag(1,...,1,0,0); beta=1",
+    "exceptional_controls": "The corank-one m=3 unique finite-root example and four rational points of the m=2 varying-level simplex.",
+    "rational_count_witnesses": 21
+  },
+  "coverage": "Polynomial identities and finite rational examples; arbitrary-parameter arguments are in the note.",
+  "result": "ALL_CHECKS_OK",
+  "square_range": {
+    "dimensions": "2<=N=m<=7; k=1,...,m; A=I+11^T; beta=1",
+    "rational_count_witnesses": 27
+  },
+  "strict_range": {
+    "curve_families": 5,
+    "dimensions": "2<=N<=6; m=N+1,N+2,N+3; ranks 0,...,N",
+    "line_families": 70,
+    "nonbase_distributions": 150,
+    "three_site_example_parameters": [
+      "-1/8",
+      "0",
+      "1/16"
+    ]
+  },
+  "two_site": {
+    "explicit_column_determinants": [
+      "1/4",
+      "-4",
+      "11/4",
+      "1"
+    ],
+    "grid": "a=i/16,b=j/16; 1<=i,j<=15; a/2<b<2a; a!=b",
+    "polynomial_identities": 9,
+    "rational_open_family_points": 98
+  }
+}

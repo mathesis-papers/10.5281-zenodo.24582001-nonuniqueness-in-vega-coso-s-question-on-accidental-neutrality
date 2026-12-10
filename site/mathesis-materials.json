@@ -1,11 +1,11 @@
 {
-  "doi": "10.5281/zenodo.24582002",
+  "doi": null,
   "reading": {},
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24582001-nonuniqueness-in-vega-coso-s-question-on-accidental-neutrality",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24582001-nonuniqueness-in-vega-coso-s-question-on-accidental-neutrality/",
   "slides": [],
-  "version": 3,
+  "version": 4,
   "visualizations": [],
   "work": "vega-coso-spectral-duality-uniqueness"
 }
