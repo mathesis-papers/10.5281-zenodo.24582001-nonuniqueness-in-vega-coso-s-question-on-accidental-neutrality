@@ -1,6 +1,9 @@
 {
   "doi": "10.5281/zenodo.25037503",
-  "reading": {},
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.24582001-nonuniqueness-in-vega-coso-s-question-on-accidental-neutrality/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.24582001-nonuniqueness-in-vega-coso-s-question-on-accidental-neutrality/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24582001-nonuniqueness-in-vega-coso-s-question-on-accidental-neutrality",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24582001-nonuniqueness-in-vega-coso-s-question-on-accidental-neutrality/",
